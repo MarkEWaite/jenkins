@@ -193,7 +193,7 @@ THE SOFTWARE.
       <groupId>org.jenkins-ci.main</groupId>
       <artifactId>jenkins-test-harness</artifactId>
       <!-- TODO: HTMLUnit 5.9.0 -->
-      <version>2594.vb_930db_0b_86f3</version>
+      <version>2595.vb_4e88b_a_4ef5c</version>
       <scope>test</scope>
       <exclusions>
         <exclusion>
